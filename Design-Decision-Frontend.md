@@ -6,3 +6,5 @@ the Admin drop-down menu, we create a new button called Manage Profile. This but
 where the admin can create a new profile data. In the profile page, the admin can view a list of available
 profile information as well as the option to remove those data. In addition, there is a group that contains fields for the admin
 to use when creating a profile. 
+
+![](https://svg.template.creately.com/hq4yzaea3)
